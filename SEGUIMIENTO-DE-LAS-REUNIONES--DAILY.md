@@ -1,7 +1,7 @@
-Reunión número 1 -- 13/09/2022:
+# Reunión número 1 -- 13/09/2022:
  - Reunión para debatir 2 ideas de potenciales proyectos de desarrollo de software.
 
-Reunión número 2 -- 18/09/2022:
+# Reunión número 2 -- 18/09/2022:
  Devolución del docente aprobando el proyecto "Mountain Hike Córdoba".
 SPRINT 0
 Fecha Inicio = 17/09/2022 - Fecha de Fin = 03/10/2022
@@ -28,10 +28,10 @@ consideraciones generales)
 
 -Se definieron los requerimientos.
 
-Reunión número 4 -- 25/09/2022:
+# Reunión número 3 -- 25/09/2022:
  - Registrar la Especificación de Requerimientos mediante la documentación IEEE830
  - Se generó logotipo de la empresa.
 
-Reunión número 5 -- 28/09/2022:
+# Reunión número 4 -- 28/09/2022:
  - Se crearon las historias de usuario y issues 
  - Se realizaron adelantos con el formulario IEEE-830: Definimos el propósito, definiciones, acrónimos y abreviaturas, perspectivas del producto y requisitos específicos.
