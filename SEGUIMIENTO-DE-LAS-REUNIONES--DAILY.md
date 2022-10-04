@@ -35,3 +35,7 @@ consideraciones generales)
 # Reunión número 4 -- 28/09/2022:
  - Se crearon las historias de usuario y issues 
  - Se realizaron adelantos con el formulario IEEE-830: Definimos el propósito, definiciones, acrónimos y abreviaturas, perspectivas del producto y requisitos específicos.
+
+# Reunión número 5 -- 04/10/2022:
+- se realizo analicis de mercado y maquetado de paginas
+- se quedo en esperar propuestas para fin de semana
