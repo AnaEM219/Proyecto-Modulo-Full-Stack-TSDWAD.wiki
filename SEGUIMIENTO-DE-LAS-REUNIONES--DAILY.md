@@ -37,5 +37,6 @@ consideraciones generales)
  - Se realizaron adelantos con el formulario IEEE-830: Definimos el propósito, definiciones, acrónimos y abreviaturas, perspectivas del producto y requisitos específicos.
 
 # Reunión número 5 -- 04/10/2022:
-- se realizo analicis de mercado y maquetado de paginas
-- se quedo en esperar propuestas para fin de semana
+- se realizó análisis de mercado y se comenzó maquetado de páginas
+- se quedó en esperar propuestas de diseño para fin de semana
+- quedamos en realizar búsqueda de imágenes
