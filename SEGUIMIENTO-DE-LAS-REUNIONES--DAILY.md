@@ -40,3 +40,7 @@ consideraciones generales)
 - se realizó análisis de mercado y se comenzó maquetado de páginas
 - se quedó en esperar propuestas de diseño para fin de semana
 - quedamos en realizar búsqueda de imágenes
+# Reunión número 5 -- 09/10/2022:
+-Organizamos la propuesta de diseño
+-Elegimos imágenes
+-Organización de tareas para armar diseño
