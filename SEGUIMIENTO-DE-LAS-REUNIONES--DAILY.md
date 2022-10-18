@@ -19,28 +19,34 @@ carrito para poder comprar”
 TAREAS
 ● Registrar la Especificación de Requerimientos mediante la documentación IEEE830
 (subirlo en una carpeta de GitHub en la rama main).
-● Git/GitHub : Instalación y registración
+● Git/GitHub : Instalación y registración.
 ● Crear Project estilo Kanban con incorporación de Historias de Usuarios, tareas, e
 incidencias.
-● Idea de mapa del Sitio
+● Idea de mapa del Sitio.
 ● Llevar registro de meetings y toda la info necesaria dentro de la Wiki de GitHub. (Ver
-consideraciones generales)
+consideraciones generales).
 
 -Se definieron los requerimientos.
 
 # Reunión número 3 -- 25/09/2022:
- - Registrar la Especificación de Requerimientos mediante la documentación IEEE830
+ - Registrar la Especificación de Requerimientos mediante la documentación IEEE830.
  - Se generó logotipo de la empresa.
 
 # Reunión número 4 -- 28/09/2022:
- - Se crearon las historias de usuario y issues 
+ - Se crearon las historias de usuario y issues.
  - Se realizaron adelantos con el formulario IEEE-830: Definimos el propósito, definiciones, acrónimos y abreviaturas, perspectivas del producto y requisitos específicos.
 
 # Reunión número 5 -- 04/10/2022:
-- se realizó análisis de mercado y se comenzó maquetado de páginas
-- se quedó en esperar propuestas de diseño para fin de semana
-- quedamos en realizar búsqueda de imágenes
+- se realizó análisis de mercado y se comenzó maquetado de páginas.
+- se quedó en esperar propuestas de diseño para fin de semana.
+- quedamos en realizar búsqueda de imágenes.
+
 # Reunión número 5 -- 09/10/2022:
--Organizamos la propuesta de diseño
--Elegimos imágenes
--Organización de tareas para armar diseño
+-Organizamos la propuesta de diseño.
+-Elegimos imágenes.
+-Organización de tareas para armar diseño.
+
+# Reunión numero 6 -- 17/10/2022:
+-Juntamos todos las partes que fueron asignadas a cada uno en un mismo archivo.
+-Realizamos nuevamente divisiones de tareas para páginas secundarias.
+-Se comenzó la realizacion de la base de datos.
