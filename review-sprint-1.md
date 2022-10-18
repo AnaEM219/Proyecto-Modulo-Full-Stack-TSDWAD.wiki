@@ -1,0 +1,1 @@
+* se completo diseño de paginas home, login, nostros
