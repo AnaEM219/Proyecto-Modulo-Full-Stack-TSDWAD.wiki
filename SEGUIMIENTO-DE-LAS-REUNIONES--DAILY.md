@@ -50,3 +50,8 @@ consideraciones generales).
 -Juntamos todos las partes que fueron asignadas a cada uno en un mismo archivo.
 -Realizamos nuevamente divisiones de tareas para páginas secundarias.
 -Se comenzó la realizacion de la base de datos.
+
+# Reunión numero 7 -- 4/11/2022:
+- Se rediseño el diagrama de tablas de la base de datos.
+- Se creo el diagrama de tablas y la base de datos respectivamente.
+- Trabajamos en la página de nuestra empresa.
