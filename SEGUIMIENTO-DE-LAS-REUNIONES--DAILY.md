@@ -55,3 +55,6 @@ consideraciones generales).
 - Se rediseño el diagrama de tablas de la base de datos.
 - Se creo el diagrama de tablas y la base de datos respectivamente.
 - Trabajamos en la página de nuestra empresa.
+
+# Reunión número 8 -- 08/11/2022:
+- Ultimamos detalles a mejorar para el correcto funcionamiento de la página.
