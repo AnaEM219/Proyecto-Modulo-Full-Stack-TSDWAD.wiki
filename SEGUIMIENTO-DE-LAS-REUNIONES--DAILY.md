@@ -46,15 +46,27 @@ consideraciones generales).
 -Elegimos imágenes.
 -Organización de tareas para armar diseño.
 
-# Reunión numero 6 -- 17/10/2022:
+# Reunión número 6 -- 17/10/2022:
 -Juntamos todos las partes que fueron asignadas a cada uno en un mismo archivo.
 -Realizamos nuevamente divisiones de tareas para páginas secundarias.
--Se comenzó la realizacion de la base de datos.
+-Se comenzó la realización de la base de datos.
 
-# Reunión numero 7 -- 4/11/2022:
+# Reunión número 7 -- 31/10/2022:
+- Se obtiene el hosting para realizar nuestro Sitio Institucional en Wordpress.
+
+# Reunión número 8 -- 4/11/2022:
 - Se rediseño el diagrama de tablas de la base de datos.
 - Se creo el diagrama de tablas y la base de datos respectivamente.
-- Trabajamos en la página de nuestra empresa.
+- Trabajamos en la página de nuestra empresa Diseñando Sin Fronteras en Wordpress.
 
-# Reunión número 8 -- 08/11/2022:
+# Reunión número 9 -- 08/11/2022:
 - Ultimamos detalles a mejorar para el correcto funcionamiento de la página.
+
+# Reunión número 10 -- 13/11/2022:
+- Realizamos el video de presentación final del proyecto.
+
+# Reunión número 11 -- 14/11/2022:
+- Resolvimos ítems que según devolución del tutor en SPRINT 1 aún estaban en proceso.
+
+
+* Cabe destacar que se registraron las reuniones realizadas mediante videollamada con el fin de debatir las tareas a desarrollar, el equipo estuvo en contacto diariamente mediante el grupo de Whatsapp para mejorar la comunicación.
